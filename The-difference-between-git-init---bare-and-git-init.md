@@ -15,4 +15,4 @@ A repository created with `git init` is for working. If you're starting a projec
 #### git init --bare
 A repository created with `git init --bare` is for sharing. If you are collaborating with a team of developers, and need a place to share changes to a repo, then you will want to create a bare repository in centralized place where all users can push their changes (often the easy choice is github.com). Because no one ever makes edits directly to files in the shared bare repo, a working tree is not needed.
 
-This info is from [this article](http://www.saintsjd.com/2011/01/what-is-a-bare-git-repository/)
+This info is from [this article](http://www.saintsjd.com/2011/01/what-is-a-bare-git-repository/).
