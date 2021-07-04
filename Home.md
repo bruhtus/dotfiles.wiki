@@ -1,4 +1,4 @@
-# The Dotfiles Wiki!
+# The Dotfiles Wiki
 
 ## Table of Contents
 
