@@ -2,7 +2,9 @@
 
 ![compositor-off-old](https://raw.githubusercontent.com/wiki/bruhtus/dotfiles/arch-linux-setup-july-2021-old.png)
 
-![compositor-off](https://raw.githubusercontent.com/wiki/bruhtus/dotfiles/arch-linux-setup-july-2021.png)
+![compositor-off-july](https://raw.githubusercontent.com/wiki/bruhtus/dotfiles/arch-linux-setup-july-2021.png)
+
+![compositor-off-august](https://raw.githubusercontent.com/wiki/bruhtus/dotfiles/arch-linux-setup-aug-2021.png)
 
 ## With compositor
 
