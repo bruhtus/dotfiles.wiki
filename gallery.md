@@ -1,6 +1,6 @@
 ## Without compositor
 
-![compositor-off-old](https://raw.githubusercontent.com/wiki/bruhtus/dotfiles/arch-linux-setup-july-2021-old.png)
+![compositor-off-old](https://raw.githubusercontent.com/wiki/bruhtus/dotfiles/images/arch-linux-setup-july-2021-old.png)
 
 ![compositor-off-july](https://raw.githubusercontent.com/wiki/bruhtus/dotfiles/arch-linux-setup-july-2021.png)
 
