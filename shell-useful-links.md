@@ -1,0 +1,23 @@
+## Shell Useful Links
+
+- https://www.shellcheck.net/
+- https://www.explainshell.com/
+- use `\` to use the actual command instead of alias (example: `\ls`).
+- print second row with first column using awk: `awk 'NR==2 {print $1}'`
+- to check if command exist or not in POSIX compliant shell: `command -v <the-command>` (source: https://stackoverflow.com/a/677212)
+- shell quotation difference: https://unix.stackexchange.com/a/503014
+- shell ${} explanation: https://stackoverflow.com/a/70402685
+- shell process substitution 1: https://linuxhandbook.com/bash-process-substitution/
+- shell process substitution 2: https://mywiki.wooledge.org/ProcessSubstitution
+- `setfont ter-124b` to increase font size in tty.
+- stackexchange about character classes: https://unix.stackexchange.com/q/505606
+- set env variable within shell alias: https://stackoverflow.com/a/33363988
+- bash reference manual: https://www.gnu.org/software/bash/manual/bash.html
+- the difference using `/usr/bin/env sh` and `/usr/bin/sh`: https://unix.stackexchange.com/a/29620 and https://stackoverflow.com/a/16365367
+- parse flags in shell script: https://unix.stackexchange.com/a/440207
+- why cd does not work with xargs: https://www.linuxquestions.org/questions/linux-newbie-8/xargs-cd-is-not-working-796219/#post3906430
+- how pipeline handle built-in command: https://www.linuxquestions.org/questions/linux-newbie-8/xargs-cd-is-not-working-796219/#post3907371
+- posix compliant shell scripting: https://wiki.ubuntu.com/DashAsBinSh
+- posix shell guide: https://pubs.opengroup.org/onlinepubs/9699919799/utilities/contents.html
+- serious shell programming: https://freebsdfrau.gitbook.io/serious-shell-programming/
+- the difference between `$_` and `!$`: https://unix.stackexchange.com/a/402447
